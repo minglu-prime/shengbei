@@ -237,11 +237,12 @@ const go = (url) => uni.navigateTo({ url })
 .hero-gods {
   position: relative;
   display: flex;
-  justify-content: space-between;
+  flex-wrap: wrap;
+  row-gap: 68rpx;
   margin-top: 56rpx;
 }
 .hero-god {
-  width: 25%;
+  flex: 1 0 210rpx;
   animation: rise 0.6s cubic-bezier(0.2, 1.4, 0.4, 1) both;
 }
 .g1 { animation-delay: 0.1s; }
