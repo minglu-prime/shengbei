@@ -4,7 +4,7 @@
   "scripts": {
     "build:data": "node scripts/build-data.mjs",
     "dev:h5": "npm run build:data && uni",
-    "build:h5": "npm run build:data && uni build",
+    "build:h5": "npm run build:data && uni build && node scripts/build-pwa.mjs",
     "dev:mp-weixin": "npm run build:data && uni -p mp-weixin",
     "build:mp-weixin": "npm run build:data && uni build -p mp-weixin && node scripts/check-mp-size.mjs"
   },
