@@ -21,6 +21,10 @@ page {
   position: relative;
   min-height: 100vh;
   padding: 32rpx 36rpx 80rpx;
+  /* #ifdef H5 */
+  padding-top: calc(32rpx + env(safe-area-inset-top, 0px));
+  padding-bottom: calc(80rpx + env(safe-area-inset-bottom, 0px));
+  /* #endif */
   box-sizing: border-box;
 }
 /* 页面内容浮在 TempleScene 场景之上，进场时由虚到实 */
